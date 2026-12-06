@@ -1,0 +1,5 @@
+# Otavix (04/11): comb sort de {objeto, chave} (0x137478) chamado com n=0 para uma categoria vazia na batalha:
+# com gap=1, t1 = n-gap = 0xFFFFFFFF e o laço varre do scratchpad até a RAM, gravando por cima de [gp-0x13f8]
+# (objeto global usado pelo tratador do GS 0x27e1f4 -> queda "JALR target=0x0"). beqz $t1 -> blez $t1: só muda o caso
+# n < gap (n=0), em que a função passa a sair sem tocar a memória; no PS2 real n=0 cairia num erro de TLB.
+1374B0 1920001A  # blez $t1, 0x13751c
