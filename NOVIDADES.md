@@ -3,6 +3,17 @@
 O Otavix Launcher mostra este arquivo na página "Novidades" do jogo. Cada atualização tem um título
 "## <data> · <versão>" e o texto em português (### pt) e inglês (### en). As mais novas ficam em cima.
 
+## 06/12/2026 · 0.1.1
+### pt
+- **Motor PS2 0.1.41:** o motor ganha funções novas usadas pelo Dirge of Cerberus (módulos carregados pelo próprio IOP, o modo MFIFO do DMA e a leitura de imagens do GS pela VIF1) e passa a gravar o registrador de erros da VIF1. Nos testes, este jogo segue igual.
+- **Gerador:** com o Visual Studio em português, um código traduzido de novo podia ir para o executável com a versão antiga; agora o gerador recompila o jogo nesse caso.
+### en
+- **PS2 engine 0.1.41:** the engine gains new features used by Dirge of Cerberus (modules loaded by the IOP itself, the DMA MFIFO mode and reading GS images through VIF1) and now stores the VIF1 error register. In testing, this game behaves the same.
+- **Generator:** with Visual Studio in Portuguese, retranslated code could end up in the executable as the old version; the generator now rebuilds the game in that case.
+### es
+- **Motor PS2 0.1.41:** el motor gana funciones nuevas usadas por Dirge of Cerberus (módulos cargados por el propio IOP, el modo MFIFO del DMA y la lectura de imágenes del GS por la VIF1) y ahora guarda el registro de errores de la VIF1. En las pruebas, este juego sigue igual.
+- **Generador:** con Visual Studio en portugués, el código traducido de nuevo podía quedar en el ejecutable con la versión antigua; ahora el generador recompila el juego en ese caso.
+
 ## 06/12/2026 · 0.1.0
 ### pt
 - **O port começa a rodar (em desenvolvimento).** Gerado a partir da sua ISO americana (SLUS-20732), com o motor PS2 0.1.40: nos nossos testes passa pelos vídeos e pelo menu e entra na primeira batalha do capítulo 1 com imagem e som; o save state salva e carrega.
