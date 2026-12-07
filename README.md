@@ -6,7 +6,7 @@
   <a href="https://github.com/otavix010/drakengard-pc/commits/main"><img alt="Última atualização" src="https://img.shields.io/github/last-commit/otavix010/drakengard-pc?label=%C3%BAltima%20atualiza%C3%A7%C3%A3o"></a>
   <a href="https://github.com/otavix010/otavix-launcher/releases/latest"><img alt="Baixar o Otavix Launcher" src="https://img.shields.io/badge/Otavix%20Launcher-baixar-b00020"></a>
   <img alt="Windows 10/11" src="https://img.shields.io/badge/Windows-10%2F11-0078d4">
-  <img alt="Linux: em teste" src="https://img.shields.io/badge/Linux-em%20teste-lightgrey">
+  <img alt="Linux / SteamOS: em desenvolvimento" src="https://img.shields.io/badge/Linux%20%2F%20SteamOS-em%20desenvolvimento-e0a000">
 </p>
 
 <p align="center">
@@ -45,8 +45,8 @@ Jogável nos nossos testes com o motor 0.1.40: passa pelos vídeos de abertura e
 
 | | **Windows** | **Linux / SteamOS** |
 |---|---|---|
-| Situação | **em desenvolvimento** (este port) | **em teste** (ainda não validado com este jogo) |
-| Como jogar | pelo launcher, ou `gerar.cmd` e `jogar.cmd` | o gerador do Linux (`scripts/linux/gerar.sh`) já vem no port, mas ainda não o validamos com este jogo; por enquanto, use o Windows |
+| Situação | **em desenvolvimento** (este port) | **em desenvolvimento** (pelo Proton) |
+| Como jogar | pelo launcher, ou `gerar.cmd` e `jogar.cmd` | `scripts/linux/gerar.sh --iso <sua ISO>` e `jogar.sh` |
 
 ## Requisitos
 
@@ -65,7 +65,7 @@ FPS de jogo, no motor publicado, sem a resolução interna (1x). **Só colocamos
 | **PC 1** | Ryzen 7 9800X3D | RTX 5080 | 45–60 na primeira batalha (medição curta) |
 | **PC 2** | Core i5-11400F | RX 9060 XT | não medido |
 | **Notebook** | Core i5-10300H (4/8) | GTX 1650 | não medido |
-| **Portátil** | Legion Go S (Linux) | Radeon 780M | ainda não testado |
+| **Portátil** | Legion Go S (Linux) | Radeon 780M | roda pelo Proton: ~30 na primeira batalha, 16–21 na cena de abertura com o exército (motor 0.1.41) |
 
 ## Problemas conhecidos
 
@@ -104,7 +104,7 @@ Depois de atualizar o port, `gerar.cmd -RefazerDe 3` baixa o motor novo, retradu
 
 **Este repositório tem o jogo?** Não. Você precisa da sua própria cópia do DVD; o gerador monta o port no seu PC a partir da sua ISO.
 
-**Roda no Linux ou no SteamOS?** Ainda não validamos este jogo no Linux. O gerador do Linux (`scripts/linux/gerar.sh`) já vem no port e funciona com os outros ports de PS2 (beta, pelo Proton); quando este passar no nosso teste, o launcher e este README avisam.
+**Roda no Linux ou no SteamOS?** Sim, pelo Proton, no mesmo estágio do Windows (em desenvolvimento). Use o GE-Proton (testado: GE-Proton 11; outros Proton podem funcionar, mas não foram testados), instalado na Steam, e abra a Steam uma vez; depois gere com `scripts/linux/gerar.sh --iso <sua ISO>` e jogue com `jogar.sh`. Na primeira vez o gerador baixa as ferramentas de compilação (o LLVM e o SDK do Windows); quem já gerou outro port não baixa de novo. Testamos num portátil com Linux (Legion Go S): gera do zero, joga, tem som e o save state salva e carrega.
 
 **O gerador disse "executável modificado" ou "edição diferente". E agora?** "Edição diferente" é outra região ou versão do disco; "executável modificado" é o mesmo disco com um executável alterado (patch, tradução, hack ou outra tiragem). Use uma cópia original sem modificações (SLUS-20732).
 
@@ -129,7 +129,7 @@ Depois de atualizar o port, `gerar.cmd -RefazerDe 3` baixa o motor novo, retradu
 
 A **native PC port** of *Drakengard* (PlayStation 2, 2004) made by **static recompilation** with the project's own PS2 engine. **Work in progress**, playable in our tests with engine 0.1.40 (intro, menus, the first battle of chapter 1, save states).
 
-**Platforms:** Windows 10/11 for now (the Linux generator, `scripts/linux/gerar.sh`, is included but not yet validated with this game; the other PS2 ports run on Linux in beta through Proton). Performance is listed only where we measured it (see the table above); machines not listed are not measured yet. **Easiest: the [Otavix Launcher](https://github.com/otavix010/otavix-launcher/releases/latest).**
+**Platforms:** Windows 10/11, and Linux / SteamOS through Proton at the same stage (in development; tested with GE-Proton 11, other Proton versions may work but were not tested; install it in Steam, then generate with `scripts/linux/gerar.sh --iso <your ISO>` and play with `jogar.sh`; on a Linux handheld (Legion Go S): about 30 in the first battle, 16–21 in the opening scene with the army). Performance is listed only where we measured it (see the table above); machines not listed are not measured yet. **Easiest: the [Otavix Launcher](https://github.com/otavix010/otavix-launcher/releases/latest).**
 
 **Bring your own game**: no game code or data here, only the function map (addresses) and translation settings. You need the **US** release (SLUS-20732, Redump "Drakengard (USA)") as an **.iso**. Install Visual Studio 2022 Build Tools with C++ and CMake (commands above), download this repository to a path without spaces, double-click **`gerar.cmd`** (it checks your ISO, extracts the disc files, downloads the prebuilt engine package (no Git needed), translates the game code on your PC and builds it, in 5 to 30 minutes), then play with **`jogar.cmd`**.
 

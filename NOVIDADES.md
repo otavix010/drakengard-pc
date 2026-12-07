@@ -3,6 +3,14 @@
 O Otavix Launcher mostra este arquivo na página "Novidades" do jogo. Cada atualização tem um título
 "## <data> · <versão>" e o texto em português (### pt) e inglês (### en). As mais novas ficam em cima.
 
+## 07/12/2026 · 0.1.2
+### pt
+- **Linux / SteamOS:** o jogo passou no nosso teste no Linux, no mesmo estágio do Windows (em desenvolvimento). Ele pode ser gerado com `scripts/linux/gerar.sh --iso <a sua ISO>` e jogado pelo Proton com `jogar.sh`. Testamos num portátil com Linux (Legion Go S): gera do zero, passa pelos vídeos e pelo menu, joga, tem som, e o save state salva e carrega. Use o GE-Proton (testado: GE-Proton 11). No Windows nada muda.
+### en
+- **Linux / SteamOS:** the game passed our Linux test, at the same stage as Windows (in development). It can be generated with `scripts/linux/gerar.sh --iso <your ISO>` and played through Proton with `jogar.sh`. We tested on a Linux handheld (Legion Go S): it generates from scratch, gets through the videos and the menu, plays, has sound, and save states save and load. Use GE-Proton (tested: GE-Proton 11). Nothing changes on Windows.
+### es
+- **Linux / SteamOS:** el juego pasó nuestra prueba en Linux, en la misma etapa que Windows (en desarrollo). Se puede generar con `scripts/linux/gerar.sh --iso <tu ISO>` y jugar por Proton con `jogar.sh`. Lo probamos en una portátil con Linux (Legion Go S): se genera desde cero, pasa los videos y el menú, se juega, tiene sonido, y el save state guarda y carga. Usa GE-Proton (probado: GE-Proton 11). En Windows no cambia nada.
+
 ## 06/12/2026 · 0.1.1
 ### pt
 - **Motor PS2 0.1.41:** o motor ganha funções novas usadas pelo Dirge of Cerberus (módulos carregados pelo próprio IOP, o modo MFIFO do DMA e a leitura de imagens do GS pela VIF1) e passa a gravar o registrador de erros da VIF1. Nos testes, este jogo segue igual.
