@@ -22,6 +22,7 @@
     "PS2X_GS_GIRO": "0",
     "PS2X_RELOGIO_REAL": "1",
     "PS2X_ESTADOS": "1",
-    "PS2X_GIF_RETOMA_END": "0"
+    "PS2X_GIF_RETOMA_END": "0",
+    "PS2X_GS_GPU_VALIDOS_BLOCO": "1"
   }
 }

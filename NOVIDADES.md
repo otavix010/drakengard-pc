@@ -3,6 +3,14 @@
 O Otavix Launcher mostra este arquivo na página "Novidades" do jogo. Cada atualização tem um título
 "## <data> · <versão>" e o texto em português (### pt) e inglês (### en). As mais novas ficam em cima.
 
+## 24/12/2026 · 0.1.8
+### pt
+- **Desempenho:** continuar a partida depois de um Game Over não deixa mais o jogo lento. A tela de Game Over também ficou fluida.
+### en
+- **Performance:** continuing after a Game Over no longer makes the game slow. The Game Over screen now runs smoothly too.
+### es
+- **Rendimiento:** continuar la partida después de un Game Over ya no deja el juego lento. La pantalla de Game Over también va fluida.
+
 ## 24/12/2026 · 0.1.7
 ### pt
 - **Gerador:** quando falta o Visual Studio Build Tools ou o Windows SDK, a mensagem do gerador agora aparece em português, inglês e espanhol.
