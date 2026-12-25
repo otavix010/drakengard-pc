@@ -65,7 +65,7 @@ FPS de jogo, no motor publicado, sem a resolução interna (1x). **Só colocamos
 | **PC 1** | Ryzen 7 9800X3D | RTX 5080 | 45–60 na primeira batalha (medição curta) |
 | **PC 2** | Core i5-11400F | RX 9060 XT | não medido |
 | **Notebook** | Core i5-10300H (4/8) | GTX 1650 | não medido |
-| **Portátil** | Legion Go S (Linux) | Radeon 780M | roda pelo Proton: ~30 na primeira batalha, 16–21 na cena de abertura com o exército (motor 0.1.41) |
+| **Portátil** | Legion Go S (Linux) | Radeon 780M | roda pelo Proton: cerca de 20 na primeira batalha e cerca de 30 na cena de abertura com o exército, com limite de 10 W (motor 0.1.46, port 0.1.8) |
 
 ## Problemas conhecidos
 
